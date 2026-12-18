@@ -29,7 +29,7 @@ Le programme d’indicateurs des saumons cohos du ruisseau Toboggan est l’un d
 
 Toboggan Creek, situated near Smithers, British Columbia, is a glacial tributary to the Bulkley River which flows into the Skeena River. This system sustains a wild coho salmon (**Oncorhynchus kisutch**,  hereafter coho) run that has been augmented by hatchery releases since 1987. Since its inception, the Toboggan Creek Salmon and Steelhead Enhancement Society (TCSSES) has overseen the hatchery operations and conducted most of the stock assessment activities tied to the program. The Toboggan Creek Coho Indicator Program is the longest standing indicator program for North Coast British Columbia and has been crucial for assessing stock trends in North Coast coho (Fisheries and Oceans Canada, 2022). This program includes both a smolt and adult program, providing vital trend information about smolt production, harvest rates, marine survival, and annual escapement. 
 
-An average of just over 32,000 adipose-clipped and coded-wire tagged (CWT’d) smolts were released annually from the  hatchery since 1987. The average adult coho escapement to Toboggan Creek was approximately 3600 individuals from 1989 to 2024, of which approximately 20% were adipose-clipped hatchery returns (Data on file, DFO Smithers). The number of adult coho migrating upstream of the Toboggan Fence on Toboggan Creek in the years preceding the 2024 smolt trapping project were 2,339 individuals in 2020, 2,917 in 2021, 4,310 in 2022 and 6,753 in 2023. 
+An average of just over 32,000 adipose-clipped and coded-wire tagged (CWT’d) smolts were released annually from the  hatchery since 1987. The average adult coho escapement to Toboggan Creek was approximately 3600 individuals from 1989 to 2024, of which approximately 20% were adipose-clipped hatchery returns (Data on file, DFO Smithers). The number of adult coho migrating upstream of the Toboggan Fence on Toboggan Creek in the years preceding the 2024 smolt trapping project were 2,339 individuals in 2020, 2,917 in 2021, 4,310 in 2022 and 6,753 in 2023.
 
 For the purposes of this report, we refer to all non-hatchery smolts as wild smolts. However, returning hatchery adults have the opportunity to spawn with wild origin adults in this stream. The outmigrating smolts are therefore a mix of wild and natural origin coho, which are visually indistinguishable (Withler et al., 2018). Since the proportion of the returning adults is approximately 20% hatchery origin, the majority of smolts are wild compared to natural origin and both will be referred to as wild throughout the report. 
 
@@ -38,7 +38,6 @@ The first iteration of the Toboggan Creek coho smolt program started in 1995 and
 The project ran sporadically  between 2002 and 2019 with incomplete documentation but methods were more consistently documented as of 2020. Efforts reverted back to coded-wire tagging hatchery smolts only, and these were used as the “marked” component of the mark-recapture program estimating the smolt run size. Since the smolt program serves as an indicator for wild coho run size, it has operated under the assumption that hatchery and wild-origin smolts follow similar trends of migration and survival. However, whether survival of hatchery and wild coho are the same is an assumption that has been recently called under question (Unpublished data, DFO Smithers, 2024). Data from 2020 to 2023 suggest that survival rates may differ between wild and hatchery-origin coho, with environmental factors, management practices, and biological characteristics potentially influencing survival outcomes (Unpublished data, DFO Smithers, 2024).
 
 The absence of a CWT hatchery smolt release in the spring of 2024, due to a disease outbreak at the hatchery, created future challenges for determining exploitation rates for fish from the 2022 brood year. However, this setback presented a valuable opportunity to focus efforts back onto a wild smolt marking initiative. Therefore, DFO Stock Assessment implemented a wild smolt trapping and CWT program in spring 2024 to bridge the gap of this missing year of hatchery CWT releases. 
-
 
 
 ## **1.1 Objectives**
@@ -78,15 +77,16 @@ To investigate the relationship between environmental variables and coho smolt o
 
 ## **2.3 BIOSAMPLING AND CWT TAGGING PROCEDURES**
 
-Detailed methods are found in Chicatun and Peck (2024), but relevant details are included below. While operating the traps, the goal was to minimize fish mortality and protect infrastructure. Tricaine methanesulfonate (TMS or MS222), diluted to 60 mg/L, was used to sedate coho smolts prior to handling. A 5-gallon bucket and medium-sized dip nets were used to transport the fish from the RST holding box to the biosampling area. Battery-operated bubblers with diffusion stones were placed in the buckets to provide aeration for the waiting fish. Water temperature was monitored and water exchanged if temperature between the buckets and the creek became greater than 2° C. 
+Detailed methods are found in Chicatun and Peck (2024), but relevant details are included below. While operating the traps, the goal was to minimize fish mortality and protect infrastructure. Tricaine methanesulfonate (TMS or MS222), diluted to 60 mg/L, was used to sedate coho smolts prior to handling. A 5-gallon bucket and medium-sized dip nets were used to transport the fish from the RST holding box to the biosampling area. Battery-operated bubblers with diffusion stones were placed in the buckets to provide aeration for the waiting fish. Water temperature was monitored and water exchanged if temperature between the buckets and the creek became greater than 2° C.
 
-Both sites carried out biosampling, adipose fin clipping and CWT marking with standard 1.1 mm tags using Multishot hand taggers (NMT, 2026). The first random 25 coho smolts removed from the trap each day were measured for fork length, nose to fork in tail (FL), to the nearest millimeter, weighed to the nearest 0.1 g, tagged and clipped. After the first 25 coho, remaining fish were visually sorted based on size and tagged using the appropriate head mold size with different tag codes: small fish (70-85 mm FL): 65/lb head mold, big fish (86-115 mm FL): 45/lb, and bigger and biggest fish (116-190 mm FL or >190 mm FL): 15/lb head mold. Any coho juveniles <70 mm FL were not tagged. This size cut off for coded-wire tagging was based on previous sampling data from Toboggan Creek where the majority of smolts were >=70 mm FL. Similar coho smolt programs also only tagged smolts >=70 mm FL or >=80 mm FL (Shaul et al., 2009; Van Will et al., 2010) and considered coho smaller than that to be  parr or fry (Noble et al., 2020).  
+Both sites carried out biosampling, adipose fin clipping and CWT marking with standard 1.1 mm tags using Multishot hand taggers (NMT, 2026). The first random 25 coho smolts removed from the trap each day were measured for fork length, nose to fork in tail (FL), to the nearest millimeter, weighed to the nearest 0.1 g, tagged and clipped. After the first 25 coho, remaining fish were visually sorted based on size and tagged using the appropriate head mold size with different tag codes: small fish (70-85 mm FL): 65/lb head mold, big fish (86-115 mm FL): 45/lb, and bigger and biggest fish (116-190 mm FL or >190 mm FL): 15/lb head mold. Any coho juveniles <70 mm FL were not tagged. This size cut off for coded-wire tagging was based on previous sampling data from Toboggan Creek where the majority of smolts were >=70 mm FL. Similar coho smolt programs also only tagged smolts >=70 mm FL or >=80 mm FL (Shaul et al., 2009; Van Will et al., 2010) and considered coho smaller than that to be  parr or fry (Noble et al., 2020). 
 
 Additionally, a weekly-stratified clip was applied to smolts at the Red Barn (upstream) trap to estimate weekly outmigration, alternating between an upper and lower caudal clip each week. We assumed this would be sufficient time between repeated marks based on observations of hatchery smolt migration speed from the hatchery ponds to the trap in previous years (TCSSES manager, pers. comm.). Recaptured fish at the downstream trap were inspected for marks. Scales were sampled from smolts with a fork length >60 mm FL, with a target of 5-10 fish sampled for each 5 mm FL fork length interval. Fish were sampled by length category regardless of whether they were in the first 25 fish or after, and FL and weight measurements were taken. Scales were sent to DFO’s Sclerochronology Lab at the end of the season for age determination following the juvenile age sampling procedure (MacLellan, 2004).
 
 Whenever there was a new tagger or tagging machine used, particularly at the beginning of the season, a small number of smolts were tagged and sacrificed to check for correct tag placement. Every fish tagged was immediately checked for retention using a V-detector (NMT, 2026) and placed in a recovery bucket. Once all the fish were tagged and recovered from the anesthetic, they were released in a calm eddy downstream. Any non-target fish were identified and, if time permitted, measured for length and weight.
 
 Unexpectedly, a small number of adipose clipped hatchery coho from previous years were caught, which were identified by their healed-over adipose-clip. These fish were checked for CWT retention, sampled, and those with a retained tag were sacrificed to check the tag code. Hatchery fish were frozen, and later dissected for CWT retrieval. A microscope was used to read the CWT codes.
+
 
 ## **2.4 OVERNIGHT RETENTION CHECKS**
 
@@ -97,6 +97,7 @@ On Mondays and Tuesdays, a target of the first 50 newly-tagged coho at each site
 Data was compiled daily and entered into Microsoft Excel spreadsheets. Analysis focused on summarizing counts by species, quantifying mortalities, visualizing migration timing by site, assessing growth patterns and age structure, correctly estimating CWT releases by tag code, and estimating the out-migrating smolt run size using a mark-recapture model. Environmental variables such as stream level and temperature were plotted to visually assess trends and to identify potential associations with migration activity.
 
 To assess the relationship between weight and length, a log-log linear regression model was applied for comparison to other years and streams. Fulton’s Condition Factor (K) was calculated to assess body condition, using the formula:
+
        
 K = W/L3 x 105                                                      	         (1)
                      
@@ -105,11 +106,13 @@ W = weight in grams
 L = fork length in millimeters. 
 
 A subsample of wild coho smolts were aged and plotted with a linear regression between fork length and date to assess the relationship between age, size, and run timing. Unaged smolts were plotted to estimate the age proportion of the run size. 
+
 To calculate the total number of tagged fish released from the project by code, the sample of overnight tag retention was used to estimate the total retained tags released each week. Retention rates from the Red Barn and Fence each week were pooled because methods and taggers did not differ by site. Where possible, retention rates were calculated by tag code to accurately adjust for the actual number of tags released.
 
-The run size of migrating smolts as of the upstream trap was calculated using mark-recapture estimators. Assumptions of mark-recapture estimators include equal mixing of marked and unmarked fish; the population being assessed is closed; and marked fish have an equal probability of being captured throughout the study (Schwarz and Taylor, 1998). The assumption of equal mixing was addressed by separating the traps by several reaches of creek, so that marked fish applied at the upstream trap had time to mix with other migrating smolts as they travelled to the downstream trap. Fish care and recovery was prioritized throughout the project to minimize any disruptive effects of marking. The closed population assumption was more difficult to address since there may have been smolts rearing in between the two traps. However, the space between the traps is a largely unused spawning zone for adults, so we assumed that most of the smolts were entering the system from upstream of the first capture location  (Data on file, DFO). The last assumption of equal probability of capture or recapture throughout the assessment period was likely violated, since smolts move directionally and temporally out of the system (i.e. smolts tagged at the end of the project are not available to be recaptured at the beginning of the project; Schwarz and Taylor 1998). Therefore, a simple Lincoln-Petersen estimator (i.e. fully pooled strata) was compared to a fully stratified estimator (i.e. all weekly strata kept as-is), and an automatic logical pooling of strata estimator (i.e. strata pooled where catchability was similar) using AICc (Burnham and Anderson, 2002).  The estimator with the lowest AICc was used to calculate the outmigrating smolt (>=70 mm FL) run size as of the first capture occasion using the SPAS package in R (Schwarz 2025, R Core Team 2025). Weekly stratification for this project assumed that all fish that arrived at the upstream (Red Barn) trap passed through the downstream (Fence) trap area within one week. 
+The run size of migrating smolts as of the upstream trap was calculated using mark-recapture estimators. Assumptions of mark-recapture estimators include equal mixing of marked and unmarked fish; the population being assessed is closed; and marked fish have an equal probability of being captured throughout the study (Schwarz and Taylor, 1998). The assumption of equal mixing was addressed by separating the traps by several reaches of creek, so that marked fish applied at the upstream trap had time to mix with other migrating smolts as they travelled to the downstream trap. Fish care and recovery was prioritized throughout the project to minimize any disruptive effects of marking. The closed population assumption was more difficult to address since there may have been smolts rearing in between the two traps. However, the space between the traps is a largely unused spawning zone for adults, so we assumed that most of the smolts were entering the system from upstream of the first capture location  (Data on file, DFO). The last assumption of equal probability of capture or recapture throughout the assessment period was likely violated, since smolts move directionally and temporally out of the system (i.e. smolts tagged at the end of the project are not available to be recaptured at the beginning of the project; Schwarz and Taylor 1998). Therefore, a simple Lincoln-Petersen estimator (i.e. fully pooled strata) was compared to a fully stratified estimator (i.e. all weekly strata kept as-is), and an automatic logical pooling of strata estimator (i.e. strata pooled where catchability was similar) using AICc (Burnham and Anderson, 2002).  The estimator with the lowest AICc was used to calculate the outmigrating smolt (>=70 mm FL) run size as of the first capture occasion using the SPAS package in R (Schwarz 2025, R Core Team 2025). Weekly stratification for this project assumed that all fish that arrived at the upstream (Red Barn) trap passed through the downstream (Fence) trap area within one week.
 
-All data manipulation and visualization was completed using R Studio (v 4.4.2; R Core Team 2025) and packages tidyverse (Wickham et al., 2019), readr (Wickham et al., 2024), ggplot2 (Wickham, 2016), dplyr (Wickham et al., 2023), knitr (Xie, 2014; Xie, 2015; Xie, 2024), kableExtra (Zhu, 2024), scales (Wickham et al., 2023), tidyr (Wickham et al., 2024), flextable (Gohel and Skintzos, 2024), FSA (Ogle et al., 2025), magrittr (Bache and Wickham, 2022), and nnet (Venables and Ripley, 2002). All code for this report is available on github at kristenpeck/TobogganSmolt2024.
+All data manipulation and visualization was completed using R Studio (v 4.4.2; R Core Team 2025) and packages tidyverse (Wickham et al., 2019), readr (Wickham et al., 2024a), ggplot2 (Wickham, 2016), dplyr (Wickham et al., 2023a), knitr (Xie, 2014; Xie, 2015; Xie, 2024), kableExtra (Zhu, 2024), scales (Wickham et al., 2023b), tidyr (Wickham et al., 2024b), flextable (Gohel and Skintzos, 2024), FSA (Ogle et al., 2025), magrittr (Bache and Wickham, 2022), and nnet (Venables and Ripley, 2002). All code for this report is available on github at kristenpeck/TobogganSmolt2024.
+
 
 
 # **3. RESULTS AND DISCUSSION**
@@ -485,7 +488,7 @@ Three different estimators were run: a  fully pooled Lincoln-Petersen, fully str
 
 kable(report.table,
       col.names = c("Model","s","t","AICc","Delta AICc","gof.chisq", "gof.df", "gof.p",  "Nhat", "Nhat SE"),
-        caption = " Comparison of candidate population estimate models for the Toboggan Creek smolt project. The Full weekly strata model did not pool any strata, the Auto (logical) pooling model pooled the first two and the last two weeks of the project, and the Logical pooling to single row (LP) model pooled all rows to essentially reduce to a Lincoln-Petersen estimate. s and t are the number of weekly strata of tagging and recapture, respectively, AICc is Akaike’s Information Criterion corrected for small sample sizes, GOF is a goodness of fit test, in this case a Chi2, df is degrees of freedom and p is probability. 
+        caption = "Table 4. Comparison of candidate population estimate models for the Toboggan Creek smolt project. The Full weekly strata model did not pool any strata, the Auto (logical) pooling model pooled the first two and the last two weeks of the project, and the Logical pooling to single row (LP) model pooled all rows to essentially reduce to a Lincoln-Petersen estimate. s and t are the number of weekly strata of tagging and recapture, respectively, AICc is Akaike’s Information Criterion corrected for small sample sizes, GOF is a goodness of fit test, in this case a Chi2, df is degrees of freedom and p is probability. 
         
 N ̂ is the run size estimate of wild smolts and N ̂ SE is the standard error around the estimate.
 ", 
@@ -504,7 +507,7 @@ Although historically the hatchery has released an average of about 32,000 tagge
 
 The program met its main objectives of estimating abundance, describing run size characteristics, and applying a large number of marks and tags on wild coho smolts. The Toboggan Creek Coho Indicator Program was maintained, and these results contribute to the many years of smolt data used to assess trends and changes over time.  Some limitations remain, particularly the uneven distribution of age samples that should be improved in future work. 
 
-The continuation of the wild smolt enumeration and CWT program will be critical for improving understanding of outmigration patterns and marine exploitation of coho in northern British Columbia. Ongoing monitoring will also be important for evaluating the assumption that wild and hatchery coho survival is comparable, which has been a key assumption of the Toboggan Creek Coho Indicator Program. Information about marine survival should be available after the fall of 2025, when the majority of the smolts released in spring of 2024 return as spawning adults (PSC NBTC, 2022). 
+The continuation of the wild smolt enumeration and CWT program will be critical for improving understanding of outmigration patterns and marine exploitation of coho in northern British Columbia. Ongoing monitoring will also be important for evaluating the assumption that wild and hatchery coho survival is comparable, which has been a key assumption of the Toboggan Creek Coho Indicator Program. Information about marine survival should be available after the fall of 2025, when the majority of the smolts released in spring of 2024 return as spawning adults (PSC, 2022). 
 
 
 \newpage
@@ -526,9 +529,9 @@ Burnham, K.P. and Anderson, D.R. (2002) Model selection and multimodel inference
 
 Chicatun, V. and Peck, K. (2024) Toboggan smolt standard operating procedures 2024 – Draft V2. Smithers, BC: Department of Fisheries and Oceans Canada, North Coast Stock Assessment Branch.
 
-Data on file. Peck, Kristen., Department of Fisheries and Oceans Canada, Northern British Columbia and Yukon Area, 3177 Tatlow Rd, Smithers, B.C. V0J2N0
+Data on file. Peck, Kristen., Department of Fisheries and Oceans Canada, Northern British Columbia and Yukon Area, 3177 Tatlow Rd, Smithers, B.C. V0J 2N0
 
-Environment Canada (2025) Real-time hydrometric data graph for Simpson Creek at the mouth (08EE012) [BC]: Water level and flow. Government of Canada. Available at: https://wateroffice.ec.gc.ca/
+Environment Canada (2025) Real-time hydrometric data graph for Simpson Creek at the mouth (08EE012) [BC]: Water level and flow. Government of Canada. Available at: https://wateroffice.ec.gc.ca/ (Accessed: March 2026)
 
 Fisheries and Oceans Canada, North Coast Stock Assessment Branch (2022) Northern British Columbia coho salmon information summary. Pacific Salmon Commission Technical Report No. 47.
 
@@ -536,17 +539,17 @@ Gohel, D. and Skintzos, P. (2024) flextable: Functions for tabular reporting. R 
 
 MacLellan, S.E. (2004) Guide for sampling structures used in age determination of Pacific salmon. Fisheries and Oceans Canada. Available at: https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/342153.pdf
 
-Noble, C.A.J., Kingshott, S., Morven, N., McCulloch, C., Davies, S., Alexander, R.F. and Bocking, R.C. (2020) Adult and juvenile coho salmon (Oncorhynchus kisutch) enumeration and coded-wire tag recovery analysis for Ksi Ts’oohl Ts’ap (Zolzap Creek), British Columbia, 2011–2019. Fisheries and Oceans Canada, Stock Assessment Division.
-
 NMT (2026). Fish Tags: Coded Wire Tag, VIE, VI Alpha. Northwest Marine Technology Inc. Available at: https://www.nmt.us/ (Accessed: March 2026).
+
+Noble, C.A.J., Kingshott, S., Morven, N., McCulloch, C., Davies, S., Alexander, R.F. and Bocking, R.C. (2020) Adult and juvenile coho salmon (Oncorhynchus kisutch) enumeration and coded-wire tag recovery analysis for Ksi Ts’oohl Ts’ap (Zolzap Creek), British Columbia, 2011–2019. Fisheries and Oceans Canada, Stock Assessment Division.
 
 Ogle, D.H., Doll, J.C., Wheeler, A.P. and Dinno, A. (2025) FSA: Simple fisheries stock assessment methods. R package version 0.9.6. Available at: https://CRAN.R-project.org/package=FSA
 
 PSC NBTC (2022). Status of coho salmon stocks and fisheries in the Northern Boundary Area. Pacific Salmon Commission, Northern Boundary Technical Committee Report TCNB (02)-3.
 
-Province of British Columbia (2023) BC Major Cities Points 1:2,000,000 (Digital Baseline Mapping). DataBC. Available at: https://catalogue.data.gov.bc.ca/dataset/bc-major-cities-points-1-2-000-000-digital-baseline-mapping/resource/cd51ee02-1bbf-47ef-be2b-4eedc12a49f1
+Province of British Columbia (2023) BC Major Cities Points 1:2,000,000 (Digital Baseline Mapping). DataBC. Available at: https://catalogue.data.gov.bc.ca/dataset/bc-major-cities-points-1-2-000-000-digital-baseline-mapping/resource/cd51ee02-1bbf-47ef-be2b-4eedc12a49f1. (Accessed: March 2026)
 
-Province of British Columbia (2008) Freshwater Atlas - Rivers. DataBC. Available at: https://catalogue.data.gov.bc.ca/dataset/freshwater-atlas-rivers
+Province of British Columbia (2008) Freshwater Atlas - Rivers. DataBC. Available at: https://catalogue.data.gov.bc.ca/dataset/freshwater-atlas-rivers. (Accessed: March 2026)
 
 QGIS Development Team (2023) QGIS Geographic Information System. QGIS version 3.30.2. Open Source Geospatial Foundation. Available at: https://qgis.org
 
@@ -554,30 +557,31 @@ R Core Team (2025) R: A language and environment for statistical computing. Vien
 
 Schwarz, C.J. (2025) SPAS: Stratified-Petersen analysis system. R package version 2025.2.1. Available at: https://CRAN.R-project.org/package=SPAS. https://doi.org/10.32614/CRAN.package.SPAS
 
-Schwarz, C.J. and Taylor, C.G. (1998) Use of the stratified-Petersen estimator in fisheries management: estimating the number of marked fish in the presence of unequal capture probabilities. Canadian Journal of Fisheries and Aquatic Sciences. https://doi.org/10.1139/f98-104
+Schwarz, C.J. and Taylor, C.G. (1998) Use of the stratified-Petersen estimator in fisheries management: estimating the number of marked fish in the presence of unequal capture probabilities. Canadian Journal of Fisheries and Aquatic Sciences 55: 2127–2140. https://doi.org/10.1139/f98-104
 
 Shaul, L.D., Crabtree, K.F., Kemp, M. and Olmsted, N. (2009) Coho salmon studies at Hugh Smith Lake, 1982–2007. Fishery Manuscript Series No. 09-04. Alaska Department of Fish and Game.
 
 SKR Consultants (1999) Toboggan Creek coho smolt enumeration 1999. Available at: https://a100.gov.bc.ca/pub/acat/documents/r53675/TobogganCreekCohoSmoltEnumeration1999_1519666161970_9663846798.pdf
 
-SKR Consultants (2001) Toboggan Creek coho smolt enumeration 2001. Available at: https://www.gov.bc.ca/TobogganCreekCohoSmoltEnumeration2001_1519664118144_9663846798.pdf
+SKR Consultants (2001) Toboggan Creek coho smolt enumeration 2001. Available at: https://a100.gov.bc.ca/pub/acat/documents/r53673/TobogganCreekCohoSmoltEnumeration2001_1519664118144_9663846798.pdf
 
-Unpublished data (2024). Peck, Kristen., Department of Fisheries and Oceans Canada, Northern British Columbia and Yukon Area, 3177 Tatlow Rd, Smithers, B.C. V0J2N0
+Unpublished data (2024). Peck, Kristen., Department of Fisheries and Oceans Canada, Northern British Columbia and Yukon Area, 3177 Tatlow Rd, Smithers, B.C. V0J 2N0
 
 Van Will, P., Stiff, H.W., Miyagi, E. and Duncan, K. (2010) Enumeration of juvenile and adult coho salmon at Black Creek, Vancouver Island, 2006. Canadian Manuscript Report of Fisheries and Aquatic Sciences No. 2928. Fisheries and Oceans Canada, Pacific Region.
 
 Venables, W.N. and Ripley, B.D. (2002) Modern applied statistics with S. 4th edn. New York, NY: Springer.
+
 Wickham, H. (2016) ggplot2: Elegant graphics for data analysis. New York, NY: Springer.
 
 Wickham, H., Averick, M., Bryan, J., Chang, W., McGowan, L.D., François, R., Grolemund, G., Hayes, A., Henry, L., Hester, J., Kuhn, M., Pedersen, T.L., Miller, E., Bache, S.M., Müller, K., Ooms, J., Robinson, D., Seidel, D.P., Spinu, V., Takahashi, K., Vaughan, D., Wilke, C., Woo, K. and Yutani, H. (2019) Welcome to the tidyverse. Journal of Open Source Software, 4(43), 1686. https://doi.org/10.21105/joss.01686
 
-Wickham, H., François, R., Henry, L., Müller, K. and Vaughan, D. (2023) dplyr: A grammar of data manipulation. R package version 1.1.4. Available at: https://CRAN.R-project.org/package=dplyr
+Wickham, H., François, R., Henry, L., Müller, K. and Vaughan, D. (2023a) dplyr: A grammar of data manipulation. R package version 1.1.4. Available at: https://CRAN.R-project.org/package=dplyr
 
-Wickham, H., Hester, J. and Bryan, J. (2024) readr: Read rectangular text data. R package version 2.1.5. Available at: https://CRAN.R-project.org/package=readr
+Wickham, H., Hester, J. and Bryan, J. (2024a) readr: Read rectangular text data. R package version 2.1.5. Available at: https://CRAN.R-project.org/package=readr
 
-Wickham, H., Pedersen, T.L. and Seidel, D. (2023) scales: Scale functions for visualization. R package version 1.3.0. Available at: https://CRAN.R-project.org/package=scales
+Wickham, H., Pedersen, T.L. and Seidel, D. (2023b) scales: Scale functions for visualization. R package version 1.3.0. Available at: https://CRAN.R-project.org/package=scales
 
-Wickham, H., Vaughan, D. and Girlich, M. (2024) tidyr: Tidy messy data. R package version 1.3.1. Available at: https://CRAN.R-project.org/package=tidyr
+Wickham, H., Vaughan, D. and Girlich, M. (2024b) tidyr: Tidy messy data. R package version 1.3.1. Available at: https://CRAN.R-project.org/package=tidyr
 
 Withler, R.E., Bradford, M.J., Willis D.M., and Holt C. (2018) Genetically Based Targets for Enhanced Contributions to Canadian Pacific Chinook Salmon Populations. DFO Can. Sci. Advis. Sec. Res. Doc. 2018/019. Xii + 88 p. (Erratum: October 2023).
 
@@ -586,9 +590,11 @@ Wolf, P. (1951) A trap for the capture of fish and other organisms moving downst
 Xie, Y. (2014) knitr: A comprehensive tool for reproducible research in R. In: Stodden, V., Leisch, F. and Peng, R.D. (eds.) Implementing reproducible computational research. Boca Raton, FL: Chapman and Hall/CRC.
 
 Xie, Y. (2015) Dynamic documents with R and knitr. 2nd edn. Boca Raton, FL: Chapman and Hall/CRC.
+
 Xie, Y. (2024) knitr: A general-purpose package for dynamic report generation in R. R package version 1.49. Available at: https://yihui.org/knitr/
 
 Zhu, H. (2024) kableExtra: Construct complex table with “kable” and pipe syntax. R package version 1.4.0. Available at: https://CRAN.R-project.org/package=kableExtra
+ 
  
 
 \newpage
